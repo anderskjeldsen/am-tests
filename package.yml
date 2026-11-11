@@ -31,5 +31,7 @@ platforms:
 buildTargets:
   - id: macos
     platform: macos
+    features: ["floatingPoint"]   # was implied by the old all-features fallback (Redmine #247)
   - id: linux-x64
     platform: linux-x64
+    features: ["floatingPoint"]   # was implied by the old all-features fallback (Redmine #247)
